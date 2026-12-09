@@ -26,7 +26,7 @@ Raw data not included cause of its size
    - Weather: temperature, humidity, wind speed, precipitation
    - Location: latitude, longitude, city
    - Lag variables: pollution 1 hour and 24 hours earlier
-3. **Models:** Random Forest and XGBoost. Both performed well. **XGBoost** was chosen because it gave a slightly better overall fit
+3. **Models:** Random Forest and XGBoost. Both performed well. **XGBoost** was chosen because it gave a slightly better without overfitting. 
 4. **Hybrid real-time system:** live data from Open-Meteo, with XGBoost filling the gaps when the live stream is interrupted
 
    ## Importance outcome/results
