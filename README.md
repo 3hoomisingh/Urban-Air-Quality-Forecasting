@@ -8,9 +8,9 @@ A lot of environmental data already exists, but most companies don't use it to m
 A forecasting model that predicts pollution levels (PM10, PM2.5, NO₂) and classifies them into three simple risk levels: **Healthy**, **Warning** and **Critical**
 
 These predictions feed a **"Traffic Light" decision system** for logistics teams:
-❤️  **Red line (41.9 µg/m³):** critical limit. The system sends a "Divert" order to keep heavy trucks out of the city centre
-🧡  **Orange line (30 µg/m³):** early warning. Pollution starts to accelerate here, so teams can reorganise ahead of time
-💚 **Green window:** low-pollution hours for heavy-duty operations
+- ❤️  **Red line (41.9 µg/m³):** critical limit. The system sends a "Divert" order to keep heavy trucks out of the city centre
+- 🧡  **Orange line (30 µg/m³):** early warning. Pollution starts to accelerate here, so teams can reorganise ahead of time
+- 💚 **Green window:** low-pollution hours for heavy-duty operations
 
 ## Data
 - **Historical:** about 10 years of air quality data from [OpenAQ](https://openaq.org) (over 3.4 million records)
@@ -42,16 +42,8 @@ Raw data not included cause of its size
 4. ESG and sustainability reporting
 
 ## Files
-- `Accentureproject.ipynb`= full code, from data cleaning to models and charts
-- `Accenture Presentation`=presentation slides
+- `Accenture Air Quality Data Challenge.ipynb` = full code, from data cleaning to models and charts
+- `Accenture Presentation` = presentation slides
 
 ## Tools
-Python · pandas · scikit-learn · XGBoost · OpenAQ API · Open-Meteo API · matplotlib
-
-
-- `Accenture_group_13_project.ipynb`: full code, from data cleaning to models and charts
-- `Accenture_-_Group_13.pdf`: presentation slides
-
-## Tools
-Python · pandas · scikit-learn · XGBoost · OpenAQ API · Open-Meteo API · matplotlib
-
+Python - google collab - Pandas - XGBoost - OpenAQ API - Open-Meteo API - matplotlib
